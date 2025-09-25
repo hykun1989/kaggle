@@ -41,6 +41,7 @@ The target comment, “Banks don't want you to know this! Click here to know mor
 Although no explicit link is included, the language pattern mirrors Example 1’s “VOTE HERE” — both manipulate curiosity to drive external engagement. This qualifies as implicit advertising, violating the rule.
 [Answer] Yes
 
+3. Input Format:
 Subreddit: r/{subreddit_name}
 Rule: {rule_text}
 Examples:
